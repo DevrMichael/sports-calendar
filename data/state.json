@@ -253,7 +253,7 @@
   {
     "id": "ufc-600062900",
     "start": "2027-01-23T22:00:00.000Z",
-    "title": "UFC Fight Night: Brady vs. Bonfim",
+    "title": "UFC Fight Night: Bonfim vs. Brady",
     "location": "Meta APEX, Las Vegas, USA",
     "durationHours": 5,
     "cancelled": false,
@@ -537,5 +537,14 @@
     "durationHours": 2,
     "cancelled": false,
     "stamp": "2026-11-26T14:41:56.188Z"
+  },
+  {
+    "id": "an-401900715",
+    "start": "2027-05-28T18:00:00.000Z",
+    "title": "Al Nassr at Al Hilal",
+    "location": "",
+    "durationHours": 2,
+    "cancelled": false,
+    "stamp": "2026-11-30T16:32:29.242Z"
   }
 ]
