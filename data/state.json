@@ -1,13 +1,5 @@
 [
   {
-    "id": "fd-560673",
-    "start": "2026-12-05T15:00:00.000Z",
-    "title": "Premier League: Manchester United FC – Coventry City FC",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-10-23T11:28:58.978Z"
-  },
-  {
     "id": "fd-575420",
     "start": "2026-12-08T20:00:00.000Z",
     "title": "UEFA Champions League: Manchester United FC – RB Leipzig",
@@ -222,15 +214,6 @@
     "durationHours": 2,
     "cancelled": false,
     "stamp": "2026-12-01T23:26:54.171Z"
-  },
-  {
-    "id": "ufc-600062700",
-    "start": "2026-12-05T15:00:00.000Z",
-    "title": "UFC Fight Night: Adesanya vs Kopylov",
-    "location": "ANB Arena, Riyadh, Saudi Arabia",
-    "durationHours": 5,
-    "cancelled": false,
-    "stamp": "2026-11-08T11:40:21.758Z"
   },
   {
     "id": "ufc-600061401",
