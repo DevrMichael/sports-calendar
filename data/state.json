@@ -1,13 +1,5 @@
 [
   {
-    "id": "fd-575420",
-    "start": "2026-12-08T20:00:00.000Z",
-    "title": "UEFA Champions League: Manchester United FC – RB Leipzig",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-10-23T11:28:58.978Z"
-  },
-  {
     "id": "fd-560683",
     "start": "2026-12-13T19:00:00.000Z",
     "title": "Premier League: Crystal Palace FC – Manchester United FC",
@@ -295,15 +287,6 @@
     "durationHours": 2,
     "cancelled": false,
     "stamp": "2026-11-21T13:13:43.260Z"
-  },
-  {
-    "id": "an-401912567",
-    "start": "2026-12-08T16:00:00.000Z",
-    "title": "Al Nassr at Al-Gharafa",
-    "location": "Thani bin Jassim Stadium, Ar-Rayyan, Qatar",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-11-25T14:51:33.120Z"
   },
   {
     "id": "an-401900858",
