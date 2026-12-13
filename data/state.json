@@ -208,15 +208,6 @@
     "stamp": "2026-12-01T23:26:54.171Z"
   },
   {
-    "id": "ufc-600061401",
-    "start": "2026-12-12T22:00:00.000Z",
-    "title": "UFC 335: Oliveira vs. Lopes",
-    "location": "T-Mobile Arena, Las Vegas, USA",
-    "durationHours": 5,
-    "cancelled": false,
-    "stamp": "2026-10-23T11:38:56.288Z"
-  },
-  {
     "id": "ufc-600062421",
     "start": "2027-01-16T22:00:00.000Z",
     "title": "UFC Fight Night: Rodriguez vs. Garcia",
@@ -228,7 +219,7 @@
   {
     "id": "ufc-600062900",
     "start": "2027-01-23T22:00:00.000Z",
-    "title": "UFC Fight Night: Bonfim vs. Brady",
+    "title": "UFC Fight Night: Brady vs. Bonfim",
     "location": "Meta APEX, Las Vegas, USA",
     "durationHours": 5,
     "cancelled": false,
@@ -236,7 +227,7 @@
   },
   {
     "id": "ufc-600062191",
-    "start": "2027-01-30T23:00:00.000Z",
+    "start": "2027-01-30T21:00:00.000Z",
     "title": "UFC 336: Van vs. Kape",
     "location": "Scotiabank Arena, Toronto, Canada",
     "durationHours": 5,
@@ -254,7 +245,7 @@
   },
   {
     "id": "ufc-600062901",
-    "start": "2027-02-13T20:00:00.000Z",
+    "start": "2027-02-13T22:00:00.000Z",
     "title": "UFC Fight Night: Pyfer vs. Nickal",
     "location": "Rocket Arena, Cleveland, USA",
     "durationHours": 5,
@@ -264,11 +255,29 @@
   {
     "id": "ufc-600062902",
     "start": "2027-02-20T22:00:00.000Z",
-    "title": "UFC 337",
+    "title": "UFC 337: Strickland vs. Imavov 2",
     "location": "Kia Center, Orlando, USA",
     "durationHours": 5,
     "cancelled": false,
     "stamp": "2026-11-15T12:28:39.626Z"
+  },
+  {
+    "id": "ufc-600063620",
+    "start": "2027-02-27T22:00:00.000Z",
+    "title": "UFC Fight Night: Vegas",
+    "location": "Meta APEX, Las Vegas, USA",
+    "durationHours": 5,
+    "cancelled": false,
+    "stamp": "2026-12-13T19:42:23.339Z"
+  },
+  {
+    "id": "ufc-600063640",
+    "start": "2027-03-27T12:00:00.000Z",
+    "title": "UFC Fight Night: Japan",
+    "location": "IG Arena, Nagoya, Japan",
+    "durationHours": 5,
+    "cancelled": false,
+    "stamp": "2026-12-13T19:42:23.339Z"
   },
   {
     "id": "nt-401936091",
