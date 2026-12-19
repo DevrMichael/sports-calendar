@@ -263,6 +263,15 @@
     "stamp": "2026-12-13T19:42:23.339Z"
   },
   {
+    "id": "ufc-600063764",
+    "start": "2027-03-20T17:00:00.000Z",
+    "title": "UFC Fight Night: London",
+    "location": "The O2, London, England",
+    "durationHours": 5,
+    "cancelled": false,
+    "stamp": "2026-12-19T10:27:08.495Z"
+  },
+  {
     "id": "ufc-600063640",
     "start": "2027-03-27T12:00:00.000Z",
     "title": "UFC Fight Night: Japan",
