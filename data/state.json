@@ -1,13 +1,5 @@
 [
   {
-    "id": "fd-560703",
-    "start": "2026-12-27T16:30:00.000Z",
-    "title": "Premier League: Manchester United FC – Nottingham Forest FC",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-10-23T11:28:58.978Z"
-  },
-  {
     "id": "fd-560717",
     "start": "2026-12-30T19:30:00.000Z",
     "title": "Premier League: Manchester United FC – Sunderland AFC",
@@ -298,15 +290,6 @@
     "durationHours": 2,
     "cancelled": false,
     "stamp": "2026-11-21T13:13:43.260Z"
-  },
-  {
-    "id": "an-401912622",
-    "start": "2026-12-27T16:00:00.000Z",
-    "title": "Al Wasl at Al Nassr",
-    "location": "Al-Awwal Park, King Fahd International Stadium, Saudi Arabia",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-11-25T14:51:33.120Z"
   },
   {
     "id": "an-401900840",
