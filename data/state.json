@@ -230,7 +230,7 @@
   },
   {
     "id": "ufc-600062902",
-    "start": "2027-02-20T22:00:00.000Z",
+    "start": "2027-02-20T21:00:00.000Z",
     "title": "UFC 337: Strickland vs. Imavov 2",
     "location": "Kia Center, Orlando, USA",
     "durationHours": 5,
@@ -240,7 +240,7 @@
   {
     "id": "ufc-600063620",
     "start": "2027-02-27T22:00:00.000Z",
-    "title": "UFC Fight Night: Vegas",
+    "title": "UFC Fight Night: Fiziev vs. Ribovics",
     "location": "Meta APEX, Las Vegas, USA",
     "durationHours": 5,
     "cancelled": false,
