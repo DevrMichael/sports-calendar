@@ -1,13 +1,5 @@
 [
   {
-    "id": "fd-560717",
-    "start": "2026-12-30T19:30:00.000Z",
-    "title": "Premier League: Manchester United FC – Sunderland AFC",
-    "durationHours": 2,
-    "cancelled": false,
-    "stamp": "2026-10-23T11:28:58.978Z"
-  },
-  {
     "id": "fd-560730",
     "start": "2027-01-02T12:30:00.000Z",
     "title": "Premier League: Brighton & Hove Albion FC – Manchester United FC",
@@ -212,7 +204,7 @@
   },
   {
     "id": "ufc-600062420",
-    "start": "2027-02-06T19:00:00.000Z",
+    "start": "2027-02-06T22:00:00.000Z",
     "title": "UFC Fight Night: Salkilld vs. Saint Denis",
     "location": "Afterpay Arena, Sydney, Australia",
     "durationHours": 5,
@@ -266,7 +258,7 @@
   },
   {
     "id": "ufc-600063640",
-    "start": "2027-03-27T12:00:00.000Z",
+    "start": "2027-03-27T23:00:00.000Z",
     "title": "UFC Fight Night: Japan",
     "location": "IG Arena, Nagoya, Japan",
     "durationHours": 5,
